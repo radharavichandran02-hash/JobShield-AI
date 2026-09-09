@@ -1,9 +1,9 @@
 import os
 
 # ==================== EMAIL CONFIG ====================
-SENDER_EMAIL = "project192003@gmail.com"
-SENDER_PASSWORD = REMOVED"  "          
-ADMIN_EMAIL = "project192003@gmail.com"
+SENDER_EMAIL = "Sender_email"
+SENDER_PASSWORD = "******"          
+ADMIN_EMAIL = "Sender_email"
 
 # ==================== FILE PATHS ====================
 USERS_FILE = "users.json"
